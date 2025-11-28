@@ -1,0 +1,84 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Attendance Tracker styles */
+.attendance-container {
+  max-width: 900px;
+  margin: 1.5rem auto;
+  text-align: left;
+  padding: 1rem 1.25rem;
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  background: #fff;
+}
+.controls {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.btn {
+  padding: 0.4rem 0.75rem;
+  border: 1px solid #ccc;
+  background: #f7f7f7;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn:hover { filter: brightness(0.98); }
+.btn.present { border-color: #2a9d8f; color: #056a5b; }
+.btn.absent { border-color: #e63946; color: #a61b2b; }
+.btn.reset { background:#fff; border-color:#999 }
+.btn.active { box-shadow: 0 0 0 2px rgba(99,102,241,0.08); }
+
+.students-list { list-style: none; padding: 0; margin: 0 0 1rem 0; }
+.student-row { display:flex; align-items:center; justify-content:space-between; padding:0.5rem 0; border-bottom:1px solid #f0f0f0; }
+.student-name { font-weight:500; }
+.buttons { display:flex; gap:0.5rem }
+
+.table-wrap { overflow:auto; }
+.attendance-table { width:100%; border-collapse: collapse; margin-top:0.5rem }
+.attendance-table th, .attendance-table td { padding:0.6rem 0.75rem; border-bottom:1px solid #eee; text-align:left }
+.attendance-table thead th { background:#fafafa; font-weight:600 }
+.row-present { background: rgba(42,157,143,0.05) }
+.row-absent { background: rgba(230,57,70,0.04) }
